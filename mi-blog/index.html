@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mi Blog</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            scroll-behavior: smooth;
+        }
+
+        section {
+            padding-top: 80px;
+            padding-bottom: 80px;
+        }
+
+        .hero {
+            background: #0d6efd;
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        footer {
+            background: #212529;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+
+            <a class="navbar-brand" href="#">Mi Blog</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inicio">Inicio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#post1">Post 1</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#post2">Post 2</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#post3">Post 3</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+
+        <div class="container">
+
+            <h1 class="display-4">Mi Blog</h1>
+
+            <p class="lead">
+                UNIR
+            </p>
+
+        </div>
+    </section>
+
+    <!-- POSTS -->
+    <div class="container">
+
+        <!-- POST 1 -->
+        <section id="post1">
+
+            <div class="row align-items-center">
+
+                <div class="col-md-6">
+                    <img src="https://picsum.photos/600/400?1" class="img-fluid rounded shadow" alt="Post 1">
+                </div>
+
+                <div class="col-md-6">
+                    <h2>Mi Primer Post</h2>
+
+                    <p>
+                        Este es un ejemplo de entrada sencilla con texto
+                        e imagen utilizando Bootstrap.
+                    </p>
+
+                    <button class="btn btn-primary">
+                        <a href="https://campusvirtual.colombia.unir.net/" target="_blank" class="btn btn-primary">
+                            Leer más
+                        </a>
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- POST 2 -->
+        <section id="post2">
+
+            <div class="row align-items-center">
+
+                <div class="col-md-6 order-md-2">
+                    <img src="https://picsum.photos/600/400?2" class="img-fluid rounded shadow" alt="Post 2">
+                </div>
+
+                <div class="col-md-6 order-md-1">
+                    <h2>Tecnología y Bootstrap</h2>
+
+                    <p>
+                        Bootstrap facilita la creación de sitios web
+                        responsive y modernos.
+                    </p>
+
+                    <button class="btn btn-success">
+                        <a href="https://github.com" target="_blank" class="btn btn-success">
+                            Ver artículo
+                        </a>
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- POST 3 -->
+        <section id="post3">
+
+            <div class="row align-items-center">
+
+                <div class="col-md-6">
+                    <img src="https://picsum.photos/600/400?3" class="img-fluid rounded shadow" alt="Post 3">
+                </div>
+
+                <div class="col-md-6">
+                    <h2>Experiencia Académica</h2>
+
+                    <p>
+                        Este blog cumple con el requisito de incluir
+                        navegación, imágenes y entradas sencillas.
+                    </p>
+
+                    <button class="btn btn-danger">
+                        <a href="https://www.wikipedia.org" target="_blank" class="btn btn-danger">
+                            Explorar
+                        </a>
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="bg-light">
+
+        <div class="container text-center">
+
+            <h2>Contacto</h2>
+
+            <p>
+                wilsonalexander.reyes198@comunidadunir.net
+            </p>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            © 2026
+        </p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+
+</html>
