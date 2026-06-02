@@ -1,2 +1,2 @@
 # blog
-Actividad 1- Aplicaciones en red
+Laboratorio 1 - Ajax y JS
