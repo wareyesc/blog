@@ -33,6 +33,57 @@
             padding: 20px;
             text-align: center;
         }
+
+        /* Banner oculto inicialmente */
+        #banner {
+            display: none;
+            padding: 15px;
+            margin-top: 20px;
+            border-radius: 5px;
+            font-weight: bold;
+            color: white;
+        }
+
+        /* Éxito */
+        .ok {
+            background-color: #28a745;
+        }
+
+        /* Error */
+        .error {
+            background-color: #dc3545;
+        }
+
+        #contenidos {
+            border: 1px solid #ccc;
+            padding: 10px;
+            margin-top: 10px;
+            min-height: 100px;
+            white-space: pre-wrap;
+        }
+
+        #contenidos,
+        #estados {
+            border: 1px solid #ccc;
+            padding: 10px;
+            margin-top: 10px;
+            min-height: 50px;
+            white-space: pre-wrap;
+        }
+
+        #cabeceras {
+            white-space: pre-wrap;
+            background: #f3f3f3;
+            padding: 10px;
+            border: 1px solid #ccc;
+        }
+
+        #estado {
+            white-space: pre-wrap;
+            background: #eef;
+            padding: 10px;
+            border: 1px solid #99c;
+        }
     </style>
 </head>
 
@@ -69,8 +120,9 @@
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="#contacto">Contacto</a>
+                        <a class="nav-link" href="#lab">Laboratorio</a>
                     </li>
+
 
                 </ul>
             </div>
@@ -177,16 +229,168 @@
 
     </div>
 
-    <!-- CONTACTO -->
-    <section id="contacto" class="bg-light">
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+
+        <div class="container">
+
+            <h1 class="display-4">LABORATORIO</h1>
+
+        </div>
+    </section>
+    <a class="navbar-brand" href="#"></a>
+    <!-- Lab -->
+    <section id="lab" class="bg-light">
 
         <div class="container text-center">
 
-            <h2>Contacto</h2>
+            <h2>Verificar Palíndromo</h2>
 
-            <p>
-                wilsonalexander.reyes198@comunidadunir.net
-            </p>
+            <input type="text" id="texto" placeholder="Escribe un texto">
+
+            <button onclick="enviarTexto()">
+                Verificar
+            </button>
+
+            <!-- Banner -->
+            <div id="banner"></div>
+
+        </div>
+    </section>
+
+    <!-- Lab -->
+    <section id="lab" class="bg-light">
+
+        <div class="container text-center">
+
+            <h2>Comparar dos números</h2>
+
+            <label>Número 1:</label>
+            <input type="number" id="num1">
+            <br><br>
+
+            <label>Número 2:</label>
+            <input type="number" id="num2">
+            <br><br>
+
+            <button onclick="comparar()">Comparar</button>
+
+            <h3 id="resultado"></h3>
+
+
+        </div>
+    </section>
+
+    <!-- Lab -->
+    <section id="lab" class="bg-light">
+
+        <div class="container text-center">
+
+            <h2>Identificar vocales de una frase</h2>
+
+            <input type="text" id="frase" placeholder="Escribe una frase">
+            <button onclick="mostrarVocales()">Mostrar vocales</button>
+
+            <h3 id="resultadoVocales"></h3>
+
+        </div>
+    </section>
+
+
+    <!-- Lab -->
+    <section id="lab" class="bg-light">
+
+        <div class="container text-center">
+
+            <h2>Contador de Vocales</h2>
+
+            <input type="text" id="fraseCont" placeholder="Escribe una frase" size="40">
+            <button onclick="contarVocales()">Contar</button>
+
+            <h3 id="resultadoContarVocales"></h3>
+
+        </div>
+    </section>
+
+
+    <!-- Lab -->
+    <section id="lab" class="bg-light">
+
+        <div class="container text-center">
+
+            <h2>URL automática</h2>
+
+            <input type="text" id="urlActual" style="width: 400px;">
+
+
+        </div>
+    </section>
+
+    <!-- Lab -->
+    <section id="lab" class="bg-light">
+
+        <div class="container text-center">
+
+            <h3>Introduce una URL</h3>
+
+            <input type="text" id="url" style="width: 400px;">
+            <button onclick="mostrarContenidos()">Mostrar Contenidos</button>
+
+            <h3>Contenidos</h3>
+            <div id="contenidos"></div>
+        </div>
+    </section>
+
+
+    <!-- Lab -->
+    <section id="lab" class="bg-light">
+
+        <div class="container text-center">
+
+
+            <h3>URL</h3>
+            <input type="text" id="urlEst" style="width: 400px;">
+            <button onclick="mostrarContenidos()">Mostrar Contenidos</button>
+
+            <h3>Estado de la petición</h3>
+            <div id="estados">No iniciada</div>
+
+
+
+        </div>
+    </section>
+
+
+    <!-- Lab -->
+    <section id="lab" class="bg-light">
+
+        <div class="container text-center">
+
+            <h2>Consulta Cabeceras</h2>
+
+            <input type="text" id="urlCab" placeholder="Ingresa una URL" size="50">
+            <button onclick="hacerPeticion()">Enviar</button>
+
+            <h3>Cabeceras HTTP de la respuesta:</h3>
+            <div id="cabeceras">Sin datos aún...</div>
+
+        </div>
+    </section>
+
+
+    <!-- Lab -->
+    <section id="lab" class="bg-light">
+
+        <div class="container text-center">
+
+            <h2>Petición Códdigo de estado</h2>
+
+            <input type="text" id="urlPet" placeholder="Ingresa una URL" size="50">
+            <button onclick="hacerPeticion()">Enviar</button>
+
+            <h3>Código de estado:</h3>
+            <div id="estado">Sin petición aún...</div>
+
 
         </div>
     </section>
@@ -200,7 +404,264 @@
 
     <!-- Bootstrap JS -->
     <script src="js/bootstrap.bundle.min.js">
+
     </script>
+
+    <script>
+
+        function enviarTexto() {
+
+            let texto = document.getElementById("texto").value;
+
+            let xhr = new XMLHttpRequest();
+
+            xhr.open("POST", "palindromo.php", true);
+
+            xhr.setRequestHeader(
+                "Content-Type",
+                "application/x-www-form-urlencoded"
+            );
+
+            xhr.onreadystatechange = function () {
+
+                if (xhr.readyState === 4 && xhr.status === 200) {
+
+                    let banner = document.getElementById("banner");
+
+                    banner.style.display = "block";
+
+                    banner.innerHTML = xhr.responseText;
+
+                    // Cambiar color según respuesta
+                    if (
+                        xhr.responseText.includes("Sí")
+                    ) {
+
+                        banner.className = "ok";
+
+                    } else {
+
+                        banner.className = "error";
+                    }
+                }
+            };
+
+            xhr.send(
+                "texto=" + encodeURIComponent(texto)
+            );
+        }
+
+    </script>
+
+    <script>
+        function comparar() {
+            let num1 = parseFloat(document.getElementById("num1").value);
+            let num2 = parseFloat(document.getElementById("num2").value);
+
+            if (isNaN(num1) || isNaN(num2)) {
+                document.getElementById("resultado").textContent =
+                    "Debe ingresar ambos números.";
+            } else if (num1 > num2) {
+                document.getElementById("resultado").textContent =
+                    "El número mayor es " + num1;
+            } else if (num2 > num1) {
+                document.getElementById("resultado").textContent =
+                    "El número mayor es " + num2;
+            } else {
+                document.getElementById("resultado").textContent =
+                    "Los dos números son iguales.";
+            }
+        }
+    </script>
+
+
+    <script>
+        function mostrarVocales() {
+            let frase = document.getElementById("frase").value;
+            let vocales = "";
+
+            for (let i = 0; i < frase.length; i++) {
+                let letra = frase[i].toLowerCase();
+
+                if ("aeiou".includes(letra)) {
+                    vocales += letra + " ";
+                }
+            }
+
+            document.getElementById("resultadoVocales").textContent =
+                "Vocales encontradas: " + vocales;
+        }
+    </script>
+
+    <script>
+        function contarVocales() {
+
+            let frase = document.getElementById("fraseCont").value
+                .toLowerCase()
+                .normalize("NFD")
+                .replace(/[\u0300-\u036f]/g, "");
+
+            let a = 0, e = 0, i = 0, o = 0, u = 0;
+
+            for (let letra of frase) {
+
+                if (!/[a-z]/.test(letra)) continue;
+
+                switch (letra) {
+                    case 'a': a++; break;
+                    case 'e': e++; break;
+                    case 'i': i++; break;
+                    case 'o': o++; break;
+                    case 'u': u++; break;
+                }
+            }
+
+            document.getElementById("resultadoContarVocales").innerHTML =
+                `<p>A: ${a}</p>
+             <p>E: ${e}</p>
+             <p>I: ${i}</p>
+             <p>O: ${o}</p>
+             <p>U: ${u}</p>`;
+        }
+    </script>
+
+
+    <script>
+        window.onload = function () {
+            document.getElementById("urlActual").value = window.location.href;
+        };
+    </script>
+
+    <script>
+        function mostrarContenidos() {
+
+            let url = document.getElementById("url").value;
+
+            let xhr = new XMLHttpRequest();
+
+            xhr.open("GET", url, true);
+
+            xhr.onreadystatechange = function () {
+
+                if (xhr.readyState === 4) {
+
+                    if (xhr.status === 200) {
+                        document.getElementById("contenidos").innerText = xhr.responseText;
+                    } else {
+                        document.getElementById("contenidos").innerText =
+                            "Error al cargar: " + xhr.status;
+                    }
+                }
+            };
+
+            xhr.send();
+        }
+    </script>
+
+    <script>
+        function mostrarContenidos() {
+
+            let estadosTexto = {
+                0: "No iniciada",
+                1: "Conexión establecida",
+                2: "Petición recibida",
+                3: "Procesando",
+                4: "Completada"
+            };
+
+            let url = document.getElementById("urlEst").value;
+
+            let xhr = new XMLHttpRequest();
+
+            function setEstado(estado) {
+                document.getElementById("estados").innerText = estadosTexto[estado];
+            }
+
+            // Simulación de estados con delay
+            setEstado(0);
+
+            setTimeout(() => {
+                setEstado(1);
+
+                setTimeout(() => {
+                    setEstado(2);
+
+                    setTimeout(() => {
+                        setEstado(3);
+
+                        // Aquí ya haces la petición real
+                        xhr.open("GET", url, true);
+
+                        xhr.onreadystatechange = function () {
+
+                            if (xhr.readyState === 4) {
+
+                                setTimeout(() => {
+                                    setEstado(4);
+
+                                }, 800); // pequeño delay final
+                            }
+                        };
+
+                        xhr.send();
+
+                    }, 800);
+
+                }, 800);
+
+            }, 800);
+        }
+    </script>
+
+    <script>
+        function hacerPeticion() {
+            const url = document.getElementById("urlEst").value;
+
+            const xhr = new XMLHttpRequest();
+            xhr.open("GET", url, true);
+
+            xhr.onreadystatechange = function () {
+                if (xhr.readyState === 4) {
+
+                    // Obtener todas las cabeceras
+                    const headers = xhr.getAllResponseHeaders();
+
+                    document.getElementById("cabeceras").textContent = headers;
+                }
+            };
+
+            xhr.send();
+        }
+    </script>
+
+    <script>
+        function hacerPeticion() {
+            const url = document.getElementById("urlPet").value;
+
+            const xhr = new XMLHttpRequest();
+            xhr.open("GET", url, true);
+
+            xhr.onreadystatechange = function () {
+
+                // Mostrar estado en cualquier cambio
+                document.getElementById("estado").textContent =
+                    "Estado readyState: " + xhr.readyState + "\n" +
+                    "Código HTTP: " + (xhr.status || "Sin respuesta") + "\n" +
+                    "Texto estado: " + (xhr.statusText || "Sin respuesta");
+
+                if (xhr.readyState === 4) {
+                    // estado final confirmado
+                    document.getElementById("estado").textContent =
+                        "PETICIÓN FINALIZADA\n\n" +
+                        "Código HTTP: " + xhr.status + "\n" +
+                        "Texto estado: " + xhr.statusText;
+                }
+            };
+
+            xhr.send();
+        }
+    </script>
+
 
 </body>
 
